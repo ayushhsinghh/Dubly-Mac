@@ -10,6 +10,11 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/ayushhsinghh/Dubly-Mac/releases/download/1.0/Dubly-1.0.0-macOS-arm64.dmg"><strong>↓ Download Dubly 1.0 for Mac (Apple silicon)</strong></a> ·
+  <a href="https://github.com/ayushhsinghh/Dubly-Mac/releases/latest">Latest release</a>
+</p>
+
+<p align="center">
   <a href="#quick-start"><strong>Get started</strong></a> ·
   <a href="#audio-controls">Audio</a> ·
   <a href="#floating-subtitles">Subtitles</a> ·
@@ -37,9 +42,11 @@ You'll need **macOS 14.2 or later**, a **Mac with Apple silicon** (M1 or newer),
 
 ### 1. Install Dubly
 
-1. Open `Dubly-Mac.dmg`.
-2. Drag **Dubly** into **Applications**.
-3. Open **Dubly** from Applications.
+1. Open the [latest GitHub release](https://github.com/ayushhsinghh/Dubly-Mac/releases/latest).
+2. Download the `.dmg` file under **Assets**.
+3. Open the downloaded file.
+4. Drag **Dubly** into **Applications**.
+5. Open **Dubly** from Applications.
 
 Look for the waveform icon in the menu bar at the top of your screen. Hover over an icon in Dubly to see its name.
 
