@@ -1,98 +1,159 @@
-# Dubly for Mac
+<p align="center">
+  <img src="docs/images/dubly-banner.png" width="100%" alt="Dubly for Mac. A sunset ferry scene with English and Spanish subtitles. Requires macOS 14.2 or later on Apple silicon.">
+</p>
 
-Listen to videos, podcasts, and other Mac audio in your preferred language. Dubly translates speech as it plays. You can hear the translation on its own, mix it with the original audio, or follow along with floating subtitles.
+<h1 align="center"><a id="top"></a>Dubly for Mac</h1>
 
-## What you need
+<p align="center">
+  Listen to videos, podcasts, and live conversations in <strong>51 languages</strong>.<br>
+  Translate speech from your Mac menu bar with Google Gemini.
+</p>
 
-- A Mac with Apple silicon (M1 or newer) running macOS 14.2 or later
-- An internet connection
-- A [Gemini API key from Google AI Studio](https://aistudio.google.com/apikey) to connect Dubly to Google's translation service
+<p align="center">
+  <a href="#quick-start"><strong>Get started</strong></a> ·
+  <a href="#audio-controls">Audio</a> ·
+  <a href="#floating-subtitles">Subtitles</a> ·
+  <a href="#keyboard-shortcuts">Shortcuts</a> ·
+  <a href="#privacy-and-cost">Privacy</a> ·
+  <a href="#troubleshooting">Help</a>
+</p>
 
-**Privacy and cost**  
-Dubly sends the selected audio to Google while translation is active. Google may charge for usage, including during silence. **All system audio** can include notifications, calls, and other apps. Choose a single app to limit what you share. Only translate audio you have permission to share.
+---
 
-Dubly saves your key in macOS Keychain. It does not save audio or transcripts on your Mac. You can delete the key in **Settings** with **Remove**.
+### What would you like to listen to?
 
-## Install and set up
+| Listening to | Try this |
+| --- | --- |
+| 🎬 **A film** | Turn on **Lower original volume**. Hear the translation over the dialogue and the full soundtrack between phrases. |
+| 🎧 **A podcast** | Mute **Original** to hear just the translation. Choose **Original speaker** or one of eight preset voices. |
+| 💬 **A language lesson** | Choose **Bilingual** subtitles to compare each phrase with its translation while you listen. |
+
+## Quick start
+
+You'll need **macOS 14.2 or later**, a **Mac with Apple silicon** (M1 or newer), an internet connection, and a [Gemini API key from Google AI Studio](https://aistudio.google.com/apikey).
+
+> [!IMPORTANT]
+> Dubly sends the selected audio to Google while translation is active. Google may charge for usage, even during silence. Choose a single app to keep other Mac audio out of the session. [Privacy and cost](#privacy-and-cost)
+
+### 1. Install Dubly
 
 1. Open `Dubly-Mac.dmg`.
 2. Drag **Dubly** into **Applications**.
 3. Open **Dubly** from Applications.
-4. Click the waveform icon in the Mac menu bar.
-5. Open **Settings** with the gear icon if the key field is hidden.
-6. Paste your Gemini API key with the clipboard icon or **⌘V**.
-7. Click **Save key**.
 
-Dubly runs in the menu bar. Hover over an icon to see its name.
+Look for the waveform icon in the menu bar at the top of your screen. Hover over an icon in Dubly to see its name.
 
-## Translate your first video
+### 2. Add your Gemini API key
+
+1. Click the waveform icon.
+2. Open **Settings** with the gear icon if the key field is hidden.
+3. Paste your Gemini API key with the clipboard icon or <kbd>⌘</kbd> <kbd>V</kbd>.
+4. Click **Save key**.
+
+### 3. Translate your first video
 
 1. Play a video in your browser or video player.
-2. Click the Dubly waveform in the menu bar.
-3. Click the refresh arrow next to **Source**.
-4. Choose the app playing the video.
-5. Select the language you want to hear under **Language**.
-6. Choose **Original speaker** or a preset voice under **Voice**.
-7. Click **Start translation**.
-8. Allow system audio recording if macOS asks.
+2. Click the refresh arrow beside **Source** in Dubly.
+3. Select the app playing the video.
+4. Choose the language you want to hear under **Language**.
+5. Choose **Original speaker** or a preset under **Voice**.
+6. Click **Start translation**.
+7. Allow system audio recording if macOS asks.
 
-The menu bar shows **Live** when Dubly starts listening. Translation begins when Dubly hears speech.
+**Live** appears in the menu bar when Dubly starts listening. Translation begins when Dubly hears speech.
 
-Click **Stop translation** when you finish. Stop translation before changing the source, language, voice, or noise reduction. To close Dubly completely, click the power icon.
+Click **Stop translation** when you finish. To quit Dubly, click the power icon.
 
-## Adjust the sound
+## Audio controls
 
-| To do this | Use this control |
+Adjust both volume sliders during playback. Stop translation before changing **Source**, **Language**, **Voice**, or **Noise reduction**.
+
+| Control | What it does |
 | --- | --- |
-| Change the volume of translated speech | **Translation** slider |
-| Change the volume of the source audio | **Original** slider |
-| Hear only the translation | Speaker icon beside **Original** |
-| Automatically lower the original during translated speech | **Lower original volume** |
-| Reduce background noise in the audio Dubly translates | **Noise reduction** |
+| **Translation** | Adjusts the volume of translated speech. |
+| **Original** | Adjusts the volume of the source audio. |
+| **Speaker icon** | Mutes or restores the original audio without changing your volume setting. |
+| **Lower original volume** | Reduces the original volume while the translation plays. |
+| **Noise reduction** | Reduces background noise in the audio Dubly translates. |
 
-For a movie, try **Lower original volume** first. You can hear the translation over the dialogue while keeping the soundtrack audible between phrases.
+## Floating subtitles
 
-## Use floating subtitles
+Turn on **Floating subtitles**. Choose **Translation only** for a single language or **Bilingual** to see the original speech above the translation.
 
-Turn on **Floating subtitles**. Choose **Translation only** to read the translation or **Bilingual** to see the original speech above it.
+> [!TIP]
+> Try the layout before starting a session. Click the eye icon to preview sample subtitles without sending audio to Google.
 
-When translation is off, click the eye icon to preview a sample without sending audio to Google.
+| Action | How to do it |
+| --- | --- |
+| **Move** | Drag the center of the subtitle box to any display. |
+| **Resize** | Hover over the box and drag either mint-colored side handle. |
+| **Customize** | Click the sliders icon. Adjust **Font size** and **Background opacity**, then click **Done**. |
+| **Reset** | Click the target icon to reset position or the double arrow to reset width. Choose **Restore defaults** to reset both and restore the original appearance. |
 
-- **Move** the subtitle box by dragging its center.
-- **Resize** it by hovering over the box and dragging either mint-colored side handle.
-- **Change the appearance** with the sliders icon. Adjust **Font size** and **Background opacity**, then click **Done**.
-- **Reset** the position or width with the target or double-arrow icon. Choose **Restore defaults** to reset all subtitle settings.
+Dubly remembers the display, position, width, font size, and background opacity. You can adjust them during playback. Changing subtitle modes or switching subtitles on or off briefly reconnects translation.
 
-Dubly remembers the display, position, width, font size, and opacity. You can move or resize the box during playback. If the box covers a video control, move it aside. Even a transparent box receives clicks.
-
-Subtitles disappear after six seconds without new speech. Dubly briefly reconnects when you toggle subtitles or change subtitle modes.
+Subtitles disappear after six seconds without new speech. If the box covers a video control, move it aside. Even a transparent box receives clicks.
 
 ## Keyboard shortcuts
 
-These shortcuts work while you use other apps. Open **Settings** to change the modifier keys or turn off **Global shortcuts**.
+Use these shortcuts while another app is open. In **Settings**, you can change the modifier keys or turn off **Global shortcuts**.
 
 | Action | Default shortcut |
 | --- | --- |
-| Start or stop translation | ⌥⌘T |
-| Mute or restore the original audio | ⌥⌘M |
-| Show or hide subtitles | ⌥⌘S |
-| Raise or lower translation volume | ⌥⌘↑ or ⌥⌘↓ |
+| Start or stop translation | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>T</kbd> |
+| Mute or restore the original audio | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>M</kbd> |
+| Show or hide subtitles | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>S</kbd> |
+| Raise translation volume | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↑</kbd> |
+| Lower translation volume | <kbd>⌥</kbd> <kbd>⌘</kbd> <kbd>↓</kbd> |
 
-⌥ means Option. ⌘ means Command.
+<kbd>⌥</kbd> Option &nbsp; · &nbsp; <kbd>⌘</kbd> Command
+
+## Privacy and cost
+
+- **Audio sharing.** Google receives audio from the source you select. **All system audio** can include calls, notifications, and other apps. Only share audio you have permission to translate.
+- **Storage.** Dubly does not save audio or transcripts on your Mac. It stores your API key in macOS Keychain. To delete the key, open **Settings** and click **Remove**.
+- **Usage.** Pausing a video leaves the translation session active. Click **Stop translation** to stop sending audio to Google.
 
 ## Troubleshooting
 
-**My app is missing from Source.**  
-Start playback before you refresh the list. Some browsers send sound through a separate helper. Look for another entry with the browser's name.
+<details>
+<summary><strong>Why is my app missing from Source?</strong></summary>
 
-**I hear the original audio but no translation.**  
+Start playback, then click the refresh arrow beside **Source**. Some browsers play audio through a separate helper. Look for another entry with the browser's name.
+
+</details>
+
+<details>
+<summary><strong>Why can I hear only the original audio?</strong></summary>
+
 Check that the selected app is playing speech. Turn up **Translation** and check your internet connection. Some protected videos block audio capture.
 
-**I denied audio recording permission.**  
-Open **System Settings → Privacy & Security**. Find the screen and system audio recording permissions, allow Dubly, and reopen the app.
+</details>
 
-**Dubly stopped translating after I changed headphones.**  
+<details>
+<summary><strong>How do I allow audio recording after denying permission?</strong></summary>
+
+1. Open **System Settings → Privacy & Security**.
+2. Find the screen and system audio recording permissions.
+3. Allow Dubly to record system audio.
+4. Quit and reopen Dubly.
+
+</details>
+
+<details>
+<summary><strong>Why did translation stop when I switched headphones?</strong></summary>
+
 Give Dubly a moment to reconnect. If the sound does not return, stop translation and start it again.
 
-**My subtitles are off screen.**  
-Open the subtitle controls with the sliders icon. Click **Reset position** to return the box to the bottom center of the display.
+</details>
+
+<details>
+<summary><strong>How do I bring subtitles back onto the screen?</strong></summary>
+
+Click the sliders icon beside **Floating subtitles**, then click **Reset position**. The box returns to the bottom center of the display.
+
+</details>
+
+<br>
+
+<p align="center"><a href="#top">↑ Back to top</a></p>
