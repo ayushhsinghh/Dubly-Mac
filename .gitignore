@@ -1,0 +1,39 @@
+# Swift Package Manager and Xcode build output
+/.build/
+/.swiftpm/
+/DerivedData/
+/build/
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+
+# Downloaded dependencies and packaged releases
+/Vendor/
+/dist/
+*.app/
+*.dmg
+/Dubly-Mac.zip
+
+# Local macOS and editor files
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+*.swp
+*~
+
+# Logs and diagnostic reports
+*.log
+*.crash
+*.profraw
+*.profdata
+
+# Local configuration, credentials and signing keys
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.key
+*.mobileprovision
+*.provisionprofile

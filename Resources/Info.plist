@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>ltd.ayush.alad.mac</string>
+<key>CFBundleExecutable</key><string>Dubly</string>
+<key>CFBundleName</key><string>Dubly</string>
+<key>CFBundleDisplayName</key><string>Dubly</string>
+<key>CFBundleVersion</key><string>8</string>
+<key>CFBundleShortVersionString</key><string>1.7.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.2</string>
+<key>LSUIElement</key><true/>
+<key>CFBundleIconFile</key><string>Dubly.icns</string>
+<key>NSAudioCaptureUsageDescription</key><string>Dubly captures the selected system sound and sends it to Google Gemini for live translation when you press Start.</string>
+</dict></plist>
